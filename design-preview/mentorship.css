@@ -94,3 +94,24 @@
 @media print { #people .mentorship-map { display: none; } }
 
 #people .mentorship-intro { font-size: 12px; line-height: 1.8; }
+
+/* Reveal labels without changing meteor positions or hit areas. */
+#people .constellation-core > strong,
+#people .constellation-core > small,
+#people .constellation-node > strong {
+  opacity: 0; visibility: hidden; transition: opacity .18s ease;
+}
+#people .constellation-core:hover > strong,
+#people .constellation-core:hover > small,
+#people .constellation-core:focus-visible > strong,
+#people .constellation-core:focus-visible > small,
+#people .constellation-node:hover > strong,
+#people .constellation-node:focus-visible > strong,
+#people .constellation-node[aria-expanded="true"] > strong {
+  opacity: 1; visibility: visible;
+}
+@media (prefers-reduced-motion: reduce) {
+  #people .constellation-core > strong,
+  #people .constellation-core > small,
+  #people .constellation-node > strong { transition: none; }
+}

@@ -36,6 +36,8 @@ jobs:
       - name: Verify generated homepage
         run: |
           test -f _site/index.html
+          head -n 1 _site/index.html | grep -qi '^<!doctype html>'
+          if grep -q '&lt;!doctype html&gt;' _site/index.html; then exit 1; fi
           test -f _site/design-preview/blog-letter.html
           test -f _site/design-preview/assets/home-optimized/home-sky-4k.webp
           grep -q 'Selected Publications' _site/index.html
