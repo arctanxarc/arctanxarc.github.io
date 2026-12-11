@@ -24,9 +24,10 @@
     root.dataset.navigationCover = 'holding';
   }
   const backgrounds = isBlog ? [`assets/art/ai-${current}-primary.webp`,`assets/art/ai-${current}-secondary.webp`] : ['assets/profile/seaside.webp'];
-  backgrounds.forEach(href => {
+  backgrounds.forEach(asset => {
+    const href = new URL(asset, document.currentScript.src).href;
     // Home declares its critical images before any blocking scripts.
-    if ([...document.querySelectorAll('link[rel="preload"][as="image"]')].some(link => link.getAttribute('href') === href)) return;
+    if ([...document.querySelectorAll('link[rel="preload"][as="image"]')].some(link => link.href === href)) return;
     const link = document.createElement('link');link.rel='preload';link.as='image';link.href=href;
     document.head.append(link);
   });
