@@ -1,0 +1,120 @@
+/* Prototype 02 */
+:root{--bg:#edf1f7;--ink:#2d3441;--muted:#687382;--accent:#6478ba;--wash:#eef0fb;--line:#e3e7ef;--radius:22px;--serif:"Songti SC",Georgia,serif}
+body{background:var(--bg);font-size:15px}
+.container{max-width:1200px}
+.header{background:rgba(255,255,255,.94);border:0;box-shadow:0 2px 20px #24335405}
+.header-inner{height:76px}
+.brand-mark{font:700 21px var(--sans);letter-spacing:-2px;border-radius:10px;background:var(--wash);padding:6px 11px}
+.brand small{letter-spacing:1px;font-size:10px}
+.brand strong{font-size:16px}
+.nav{font-size:13px}
+.review-bar{background:#dde4f0;color:#4d5c72;font-size:12px;gap:18px;padding:9px 20px}
+.review-bar a{font-weight:500;text-decoration:none;padding:0 8px;border-left:1px solid #bfc9db}
+.review-bar a:hover{text-decoration:underline}
+.hero{margin-top:30px;padding:42px;background:white;border-radius:24px;gap:50px;grid-template-columns:minmax(0,1fr) 235px;position:relative;overflow:hidden;border:1px solid #e3e7ef}
+.hero::before{content:"";position:absolute;right:0;top:0;width:34%;height:100%;background:url('assets/lake.svg') center/cover;opacity:.6;pointer-events:none}
+.hero>div{position:relative}
+.hero h1{font:600 43px var(--sans);letter-spacing:-1.5px;margin:13px 0 22px}
+.hero .eyebrow{font-size:12px;letter-spacing:.6px;text-transform:none}
+.hero .intro{font-size:14px;line-height:1.9;color:#535f70}
+.hero .intro a{color:#5873ae;text-decoration-color:#c5cde1}
+.hero-links{font-size:13px;gap:17px}
+.portrait-frame{padding:9px;border-radius:17px;background:white;box-shadow:0 10px 28px #3342601c;transform:rotate(3deg)}
+.portrait-frame img{border-radius:10px;width:215px;height:230px}
+.portrait-caption{font-size:11px;letter-spacing:.5px}
+.pill{font-size:11px;padding:5px 10px}
+.intro-strip{display:none}
+.section-heading h2{font:600 25px var(--sans);letter-spacing:0}
+.section-heading .number{display:none}
+.home-news{background:#fff;border-radius:18px;padding:23px 26px;font-size:13px}
+.home-news li{font-size:13px}
+.home-news time{color:#6478ba;font-size:12px}
+.paper{border:none;padding:24px;grid-template-columns:260px 1fr;gap:25px}
+.paper h3{font-size:17px;line-height:1.55}
+.paper img{height:150px}
+.paper .authors{font-size:12px}
+.venue{font-size:11px;background:#eef0fb;padding:4px 8px;border-radius:5px}
+.paper-links{font-size:12px}
+.paper-links .interpretation{margin-left:0}
+.preview-options{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:25px}
+.preview-option{display:block;background:white;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px #34426207;border:1px solid var(--line)}
+.option-image{height:170px;background:url('assets/lake.svg') center/cover;position:relative}
+.option-image::after{content:"";position:absolute;bottom:25px;left:27px;right:27px;height:49px;border-radius:9px;background:#ffffffed;box-shadow:0 7px 15px #33445c0f}
+.option-letter .option-image{background:#e9e1cd url('assets/bamboo.svg') right center/auto 170px no-repeat}
+.option-letter .option-image::after{border-radius:0;background:#fff9e9;border:1px solid #cbbf9d;box-shadow:5px 5px 0 #d5c9aa;transform:rotate(-2deg);left:50px;right:50px;height:90px;bottom:30px}
+.option-content{padding:20px 25px}
+.option-content h3{margin:0 0 8px;font-size:20px}
+.option-content p{font-size:13px;margin:0;color:var(--muted)}
+.blog-intro{height:270px;background:#d8e8e9 url('assets/lake.svg') center/cover;border-radius:22px;margin:25px 0;display:flex;align-items:flex-end;padding:30px 38px;border:0}
+.blog-intro-text{padding:19px 25px;background:#ffffffed;border-radius:15px;box-shadow:0 7px 25px #3055680d;min-width:310px}
+.blog-intro h1{font:600 33px var(--sans);letter-spacing:-.5px;margin:5px 0 7px}
+.blog-intro .eyebrow{font-size:11px;letter-spacing:1px;color:#6678a6}
+.blog-intro p{font-size:13px;color:#52627a}
+.mountains{display:none}
+.blog-layout{grid-template-columns:240px minmax(0,1fr);gap:25px}
+.sidebar-card{border:0;padding:23px;border-radius:20px}
+.sidebar-profile{padding-top:105px;position:relative;overflow:hidden;text-align:center}
+.sidebar-profile::before{content:"";position:absolute;top:0;left:0;width:100%;height:105px;background:url('assets/lake.svg') 55% 30%/cover}
+.sidebar-profile img{width:84px;height:84px;border:5px solid white;position:relative;margin:-43px auto 12px;background:white}
+.sidebar-profile h2{font:600 19px var(--sans);margin:0 0 8px}
+.sidebar-profile p{font-size:12px}
+.sidebar-card h3{font-size:12px;letter-spacing:0;color:var(--ink);font-weight:600}
+.category-button{font-size:13px;padding:10px 12px}
+.sidebar-note{display:none}
+.style-switch{padding:5px;background:#dce3f1;border-radius:11px}
+.style-switch a,.style-switch button{display:block;padding:8px 17px;border:0;border-radius:8px;font-size:12px;white-space:nowrap;color:#56657c;background:transparent}
+.style-switch a[aria-current=page],.style-switch button[aria-pressed=true]{background:white;box-shadow:0 2px 7px #263a6010;color:#4b61a2;font-weight:600}
+.blog-toolbar{margin-bottom:16px;gap:14px}
+.search-input{font-size:12px;width:230px;padding:12px 14px;border:0}
+.blog-result{font-size:11px}
+.posts{gap:22px}
+.post-card{border:0;border-radius:20px;grid-template-columns:230px minmax(0,1fr);padding:0;gap:0;min-height:235px;overflow:hidden;box-shadow:0 5px 18px #34426206}
+.post-card>div:first-child{grid-column:2;padding:25px 28px;grid-row:1}
+.post-card>.post-visual{grid-column:1;grid-row:1;height:100%;border-radius:0;min-height:235px;background:#dae6f2}
+.post-card h2{font:600 23px/1.55 var(--sans);margin:13px 0}
+.post-card p{font-size:13px;line-height:1.8}
+.post-meta{font-size:11px;gap:13px}
+.post-visual img{padding:12px;background:#f7f9fc}
+.post-card .pill{font-size:10px;padding:3px 9px}
+.post-visual .visual-word{font-size:26px;letter-spacing:2px}
+.reading-sheet{border:none;padding:48px 55px}
+.article-heading h1{font:600 34px/1.5 var(--sans)}
+.reading-hint{display:none}
+.footer{font-size:11px}
+body[data-style=letter]{--bg:#e5dfcf;--surface:#fffbed;--ink:#453e32;--muted:#796e59;--accent:#985848;--wash:#f2ead7;--line:#d7c8a6;--radius:2px;background:#e5dfcf url('assets/paper.svg') repeat;background-size:160px 160px}
+body[data-style=letter] .header{background:#f8f3e7eF;border-bottom:1px solid #c7bda6;box-shadow:none}
+body[data-style=letter] .brand-mark{background:none;color:#945044;font-family:"Songti SC",serif;border:1px solid #a77564;border-radius:0;font-size:21px;letter-spacing:-1px;padding:2px 7px}
+body[data-style=letter] .review-bar{background:#d7cfbb;color:#5e5646}
+body[data-style=letter] .review-bar a{border-color:#b9ad94}
+body[data-style=letter] .blog-intro{height:240px;background:#f5efdd url('assets/bamboo.svg') right center/auto 250px no-repeat;border-radius:0;border:1px solid #c7b995;box-shadow:5px 5px 0 #d5ccb8;align-items:center;padding:35px 45px;margin-bottom:35px}
+body[data-style=letter] .blog-intro-text{background:none;box-shadow:none;padding:0}
+body[data-style=letter] .blog-intro h1{font:42px "Kaiti SC","STKaiti",serif;letter-spacing:9px;margin:12px 0}
+body[data-style=letter] .blog-intro .eyebrow{color:#945044;font-size:12px;letter-spacing:3px}
+body[data-style=letter] .blog-intro p{font-family:"Songti SC",serif;color:#6b6352;font-size:15px;letter-spacing:2px}
+body[data-style=letter] .sidebar-card{background:#f4eddb;border:1px solid #cabd9d;border-radius:0}
+body[data-style=letter] .sidebar-profile{padding-top:24px;text-align:left}
+body[data-style=letter] .sidebar-profile::before{display:none}
+body[data-style=letter] .sidebar-profile img{border:4px solid #fffbed;width:66px;height:66px;margin:0 0 14px;border-radius:2px;box-shadow:2px 2px 0 #d3c5a7}
+body[data-style=letter] .sidebar-profile h2{font:23px var(--serif)}
+body[data-style=letter] .style-switch{background:#d6ccb5;border-radius:2px}
+body[data-style=letter] .style-switch a,body[data-style=letter] .style-switch button{border-radius:0}
+body[data-style=letter] .style-switch a[aria-current=page],body[data-style=letter] .style-switch button[aria-pressed=true]{background:#fffbed;color:#985848}
+body[data-style=letter] .post-card{position:relative;display:block;padding:28px 34px 26px 64px;border:1px solid #c4b48f;border-left:1px solid #c4b48f;border-radius:1px;background:#fffbed url('assets/paper.svg') repeat;box-shadow:5px 6px 0 #d2c6aa;min-height:0;overflow:visible}
+body[data-style=letter] .post-card::before{content:"笺";position:absolute;left:21px;top:32px;border:1px solid #aa6553;color:#aa6553;font:19px "Kaiti SC",serif;padding:2px 4px;transform:rotate(-5deg)}
+body[data-style=letter] .post-card::after{content:"";position:absolute;left:51px;top:22px;bottom:22px;width:1px;background:#d8c8a4}
+body[data-style=letter] .post-card>div:first-child{padding:0}
+body[data-style=letter] .post-card>.post-visual{display:none}
+body[data-style=letter] .post-card h2{font:27px/1.55 "Kaiti SC","STKaiti",var(--serif);letter-spacing:1px;margin:12px 0}
+body[data-style=letter] .post-card p{font:15px/1.9 "Songti SC",serif;color:#756a55}
+body[data-style=letter] .post-card .pill{background:transparent;border:none;padding-left:0;margin-right:5px;color:#8b795d}
+body[data-style=letter] .post-meta{color:#987154}
+body[data-style=letter] .search-input{background:#fbf6e9;border:1px solid #cebf9f;border-radius:1px}
+body[data-style=letter] .reading-sheet{border:1px solid #c0af8a;border-radius:0;padding:52px 65px 60px 80px;box-shadow:7px 8px 0 #d2c6aa;background:#fffbed url('assets/paper.svg') repeat}
+body[data-style=letter] .reading-sheet::before{content:"";position:absolute;top:30px;bottom:30px;left:49px;width:1px;background:#d6a79a}
+body[data-style=letter] .article-heading{padding-bottom:25px;border-bottom:3px double #c3b28a}
+body[data-style=letter] .article-heading h1{font:38px/1.5 "Kaiti SC","STKaiti",serif;letter-spacing:2px}
+body[data-style=letter] .article-deck{font-family:"Songti SC",serif}
+body[data-style=letter] .article-body{font-family:"Songti SC","STSong",serif;font-size:18px;line-height:2.1}
+body[data-style=letter] .signature::before{content:"笺"}
+@media(max-width:900px){.post-card{grid-template-columns:170px minmax(0,1fr)}.hero{grid-template-columns:1fr 190px;padding:30px;gap:25px}.portrait-frame img{height:210px}.paper{grid-template-columns:180px 1fr}.blog-layout{grid-template-columns:200px minmax(0,1fr)}.post-card>div:first-child{padding:23px}.hero h1{font-size:36px}}
+@media(max-width:650px){.container{padding:0 16px}.review-bar{font-size:10px;gap:8px;padding:7px}.review-bar span{width:100%;text-align:center}.header-inner{height:auto}.hero{margin-top:18px;padding:25px;grid-template-columns:1fr}.hero::before{width:100%;height:160px;opacity:.45}.hero h1{font-size:35px}.portrait-frame{width:115px;padding:6px;margin:0}.portrait-frame img{height:120px}.hero .intro{font-size:13px}.paper{grid-template-columns:1fr}.preview-options{grid-template-columns:1fr;gap:16px}.section-heading h2{font-size:23px}.home-news{padding:20px}.blog-intro{height:210px;padding:20px;background-position:58% center}.blog-intro-text{padding:14px 18px;min-width:0}.blog-intro h1{font-size:28px}.blog-intro p{max-width:100%;font-size:12px}.blog-layout{grid-template-columns:1fr;gap:12px}.sidebar-profile{display:none}.sidebar-card{padding:9px;margin:0}.category-button{font-size:11px;padding:9px 5px}.style-switch{width:100%;text-align:center}.style-switch a{flex:1}.search-input{width:100%}.post-card{display:flex;flex-direction:column;min-height:0}.post-card>.post-visual{order:-1;width:100%;height:155px;min-height:155px}.post-card>div:first-child{padding:23px}.post-card h2{font-size:21px}.reading-sheet{padding:30px 23px}.article-heading h1{font-size:28px}.article-controls .style-switch{width:100%}body[data-style=letter] .blog-intro{height:210px;padding:23px;background-size:auto 210px;background-position:right -120px center}body[data-style=letter] .blog-intro h1{font-size:34px;letter-spacing:6px}body[data-style=letter] .blog-intro p{font-size:13px;letter-spacing:0}body[data-style=letter] .post-card{display:block;padding:22px 23px 22px 50px}body[data-style=letter] .post-card::before{left:12px;top:28px;font-size:16px}body[data-style=letter] .post-card::after{left:39px}body[data-style=letter] .post-card h2{font-size:25px}body[data-style=letter] .reading-sheet{padding:30px 23px 35px 36px}body[data-style=letter] .reading-sheet::before{left:20px}body[data-style=letter] .article-heading h1{font-size:28px}body[data-style=letter] .article-body{font-size:17px}}

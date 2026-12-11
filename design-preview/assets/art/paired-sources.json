@@ -1,0 +1,59 @@
+[
+  {
+    "file": "plum-light-feather.webp",
+    "title": "Plum blossoms",
+    "artist": "Jin Nong",
+    "objectId": 36432,
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/36432",
+    "downloadUrl": "https://images.metmuseum.org/CRDImages/as/original/DP160540.jpg",
+    "isPublicDomain": true,
+    "license": "CC0 / The Met Open Access",
+    "cropNormalized": [
+      0.04,
+      0.36,
+      0.84,
+      0.58
+    ],
+    "modifications": "Crop excluding inscriptions; transparent edge feathering; no rotation",
+    "width": 1200,
+    "height": 880
+  },
+  {
+    "file": "orchid-light-feather.webp",
+    "title": "Orchids and bamboo",
+    "artist": "Zheng Xie",
+    "objectId": 49244,
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/49244",
+    "downloadUrl": "https://images.metmuseum.org/CRDImages/as/original/DP204895_CRD.jpg",
+    "isPublicDomain": true,
+    "license": "CC0 / The Met Open Access",
+    "cropNormalized": [
+      0.385,
+      0.08,
+      0.605,
+      0.89
+    ],
+    "width": 1400,
+    "height": 1044,
+    "modifications": "Crop to botanical detail excluding mounting and inscriptions; soft transparent edges; no rotation"
+  },
+  {
+    "file": "bamboo-light-feather.webp",
+    "title": "Windblown bamboo",
+    "artist": "Xia Chang",
+    "objectId": 44590,
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/44590",
+    "downloadUrl": "https://images.metmuseum.org/CRDImages/as/original/DP154126.jpg",
+    "isPublicDomain": true,
+    "license": "CC0 / The Met Open Access",
+    "cropNormalized": [
+      0.28,
+      0.18,
+      0.405,
+      0.35
+    ],
+    "width": 1122,
+    "height": 1400,
+    "modifications": "Crop to botanical detail excluding mounting and inscriptions; soft transparent edges; no rotation"
+  }
+]

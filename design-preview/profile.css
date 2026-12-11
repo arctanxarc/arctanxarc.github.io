@@ -1,0 +1,32 @@
+/* Keep the Profile image aligned to its own content column. */
+body[data-page="home"] #profile .intro-background {
+  inset: 0;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+}
+#profile .intro-background::before {
+  inset: 0;
+  background-image: url("assets/profile/seaside.webp");
+  background-size: cover;
+  background-position: center 48%;
+  filter: saturate(.85);
+  opacity: .68;
+  mask-image: none;
+  -webkit-mask-image: none;
+}
+#profile .intro-background::after {
+  background: linear-gradient(to right, rgba(228,237,246,.18), rgba(238,244,250,.40) 25%, rgba(238,244,250,.46) 78%, rgba(228,237,246,.26));
+}
+@media (max-width: 600px) {
+  #profile .intro-background::before { background-position: 68% center; opacity: .58; }
+  #profile .intro-background::after {
+    background: linear-gradient(to bottom, rgba(232,240,248,.24), rgba(240,245,250,.56) 34%, rgba(240,245,250,.62) 85%);
+  }
+}
+#profile .intro a,
+#profile .hero-links a { text-decoration: none; border-bottom: 0; }
+body[data-page="home"] #main { padding-bottom: 64px; }
+@media (max-width: 600px) {
+  body[data-page="home"] #main { padding-bottom: 40px; }
+}

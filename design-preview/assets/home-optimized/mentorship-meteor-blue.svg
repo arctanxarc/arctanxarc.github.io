@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="48" viewBox="0 0 240 48">
+<style>
+.burn { animation: burn 2.8s ease-in-out infinite; }
+.filament { animation: shimmer 3.6s ease-in-out infinite; }
+.spark { opacity:.18; animation: sparkle 3.2s ease-in-out infinite; }
+.spark:nth-child(2) { animation-delay:-1.3s; }
+.spark:nth-child(3) { animation-delay:-2.2s; }
+@keyframes burn { 0%,100% { opacity:.72; } 28% { opacity:.95; } 52% { opacity:.65; } 76% { opacity:.88; } }
+@keyframes shimmer { 0%,100% { opacity:.38; } 48% { opacity:.8; } 70% { opacity:.5; } }
+@keyframes sparkle { 0%,100% { opacity:.08; } 35% { opacity:.65; } 58% { opacity:.15; } }
+@media (prefers-reduced-motion:reduce) { .burn,.filament,.spark { animation:none; } .spark { opacity:.25; } }
+</style>
+<defs>
+  <linearGradient id="wake" x1="8" y1="24" x2="230" y2="20" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#f7fdff" stop-opacity=".94"/>
+    <stop offset=".12" stop-color="#87deff" stop-opacity=".88"/>
+    <stop offset=".44" stop-color="#87deff" stop-opacity=".46"/>
+    <stop offset=".78" stop-color="#4baff2" stop-opacity=".16"/>
+    <stop offset="1" stop-color="#4baff2" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="spine" x1="8" y1="24" x2="224" y2="20" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#ffffff"/><stop offset=".2" stop-color="#ecf4ff" stop-opacity=".92"/>
+    <stop offset=".52" stop-color="#87deff" stop-opacity=".6"/>
+    <stop offset="1" stop-color="#87deff" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="haze" x="-30%" y="-180%" width="160%" height="460%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="soft" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation=".7"/></filter>
+</defs>
+<!-- One integrated, slightly curved wake: narrow at the head and vanishing at the far end. -->
+<path d="M8 24 Q32 17 74 19 Q152 23 233 19 Q153 25 74 28 Q32 30 8 24Z" fill="url(#wake)" opacity=".65" filter="url(#haze)"/>
+<path d="M8 24 Q27 20 65 22 Q140 25 233 19 Q140 26 65 26 Q27 28 8 24Z" fill="url(#wake)" filter="url(#soft)"/>
+<path d="M8 24 Q54 22.8 110 24 Q177 24.5 232 19" fill="none" stroke="url(#spine)" stroke-width="1.35" stroke-linecap="round"/>
+<!-- Small offset filament, like the split streak in the reference sky. -->
+<path class="filament" d="M11 24 Q25 16 49 16.5 Q90 18 151 21" fill="none" stroke="url(#wake)" stroke-width=".7" opacity=".45"/>
+<path class="burn" d="M5 25 Q12 19 28 21 Q20 24 7 26Z" fill="#fff" opacity=".72" filter="url(#soft)"/>
+<path d="M6 24.5 Q12 22 22 22.8 Q14 24.2 6 24.5Z" fill="#fff"/>
+<g fill="#f1f7ff">
+<ellipse class="spark" cx="48" cy="23.3" rx="2.4" ry=".65"/>
+<ellipse class="spark" cx="99" cy="23.9" rx="2.8" ry=".55"/>
+<ellipse class="spark" cx="159" cy="23.4" rx="2.2" ry=".45"/>
+</g>
+</svg>

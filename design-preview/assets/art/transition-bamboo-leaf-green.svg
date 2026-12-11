@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80">
+<defs>
+ <linearGradient id="leaf" x1="0" y1="0" x2="0.25" y2="1"><stop stop-color="#527968"/><stop offset=".42" stop-color="#305c49"/><stop offset=".6" stop-color="#1d4335"/><stop offset="1" stop-color="#416b56"/></linearGradient>
+ <linearGradient id="vein"><stop stop-color="#244536"/><stop offset=".55" stop-color="#91ad98"/><stop offset="1" stop-color="#577d65"/></linearGradient>
+</defs>
+<path d="M14 54C59 9 146 9 228 21C189 28 156 48 111 60C69 72 32 63 14 54Z" fill="url(#leaf)"/>
+<path d="M6 59C71 50 151 27 228 21" fill="none" stroke="url(#vein)" stroke-width="1.8" stroke-linecap="round"/>
+<g fill="none" stroke="#91ad98" stroke-opacity=".28" stroke-width=".8">
+ <path d="M44 53Q51 34 67 23M64 48Q73 31 89 20M87 42Q99 28 113 18M113 36Q128 24 142 18M144 29Q159 21 175 19M171 25Q185 20 195 20"/>
+ <path d="M43 54Q58 62 69 63M65 49Q80 60 93 63M88 43Q102 53 115 58M114 36Q125 45 136 50M143 30Q153 36 164 38M170 25Q180 28 189 28"/>
+</g>
+<path d="M16 53C60 12 146 11 220 21" fill="none" stroke="#7d9d87" stroke-opacity=".38" stroke-width="1"/>
+</svg>

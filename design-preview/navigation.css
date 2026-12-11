@@ -1,0 +1,8 @@
+@view-transition { navigation:auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration:160ms; animation-timing-function:ease-out; }
+html[data-navigation-cover]::after { content:""; position:fixed; inset:0; z-index:20000; pointer-events:none; background:var(--navigation-paper,#f8f9fb); opacity:1; }
+html[data-navigation-cover="leaving"]::after { opacity:0; transition:opacity 100ms ease-out; }
+@media(prefers-reduced-motion:reduce) {
+ ::view-transition-old(root), ::view-transition-new(root) { animation:none; }
+ html[data-navigation-cover="leaving"]::after { transition:none; }
+}

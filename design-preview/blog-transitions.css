@@ -1,0 +1,11 @@
+body[data-page="blog"] .blog-layout { display:block; padding-bottom:80px; }
+body[data-page="blog"] .blog-layout > section { max-width:850px; margin:0 auto; }
+body[data-page="blog"] .empty-state { background:transparent; border:0; text-align:left; padding:35px 0; color:var(--muted); }
+.botanical-transition, .botanical-arrival { position:fixed; inset:0; overflow:hidden; z-index:10000; pointer-events:none; }
+.botanical-transition { isolation:isolate; perspective:1000px; }
+.transition-paper, .transition-curtain { position:absolute; inset:0; background-color:var(--arrival-paper); background-image:url('assets/paper.svg'); background-size:160px; opacity:0; }
+.transition-curtain { z-index:3; }
+.transition-plant { position:absolute; display:block; opacity:0; transform-origin:50% 95%; mask-image:linear-gradient(to top,#000 42%,transparent 55%); -webkit-mask-image:linear-gradient(to top,#000 42%,transparent 55%); mask-size:100% 230%; -webkit-mask-size:100% 230%; mask-repeat:no-repeat; -webkit-mask-repeat:no-repeat; }
+.transition-plant img { display:block; width:100%; max-width:none; height:auto; transform-origin:50% 95%; }
+.transition-drift { position:absolute; top:0; left:0; display:block; max-width:none; height:auto; opacity:0; transform-origin:40% 60%; }
+@media(prefers-reduced-motion:reduce) { .botanical-transition, .botanical-arrival { display:none!important; } }

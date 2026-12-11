@@ -1,0 +1,96 @@
+@charset "UTF-8";
+/* Times is the common text face; CJK glyphs fall back to a serif Chinese face. */
+:root {
+  --times: "Times New Roman", Times, "Songti SC", "STSong", "SimSun", serif;
+  --serif: var(--times);
+  --sans: var(--times);
+}
+body, body *:not(math):not(math *) {
+  font-family: var(--times) !important;
+}
+.people-list {
+  display: grid;
+  gap: 9px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.people-list li {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  column-gap: 18px;
+  font-size: 12px;
+  line-height: 1.75;
+}
+.people-list strong { font-size: 13px; font-weight: 600; }
+.people-list small { display: block; font-size: 11px; }
+.people-list a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) {
+  .people-list li { grid-template-columns: 90px minmax(0, 1fr); column-gap: 12px; font-size: 11px; }
+  .people-list strong { font-size: 12px; }
+  .people-list small { font-size: 10px; }
+}
+
+/* Keep school dates beside the name rather than at the page edge. */
+#education .experience-list li{grid-template-columns:52px minmax(0,1fr)}
+.experience-title{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 18px}
+#education .experience-title time{margin:0;font-size:11px;white-space:nowrap}
+.mentorship-map{height:230px;position:relative;margin:12px 0 16px;overflow:hidden;border:1px solid var(--line);background:var(--surface);border-radius:4px}
+.constellation-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.constellation-lines path{fill:none;stroke:var(--accent);stroke-width:1;stroke-opacity:.45;stroke-dasharray:3 8;animation:constellation-flow 12s linear infinite}
+@keyframes constellation-flow{to{stroke-dashoffset:-88}}
+.constellation-core,.constellation-node{position:absolute;transform:translate(-50%,-50%);text-align:center;z-index:1;line-height:1.4}
+.constellation-core{width:135px;pointer-events:none}
+.constellation-core>span{display:block;font-size:35px;color:var(--accent)}
+.constellation-core strong{display:block;font-size:13px;font-weight:600}
+.constellation-core small{font-size:10px}
+.constellation-node{border:0;background:transparent;padding:7px 9px;min-width:90px;color:var(--ink)}
+.constellation-node>span{display:block;font-size:23px;color:var(--accent);transition:transform .2s}
+.constellation-node strong{display:block;font-size:12px;font-weight:500}
+.constellation-node:hover>span,.constellation-node[aria-pressed=true]>span{transform:scale(1.2)}
+.constellation-node[aria-pressed=true] strong{text-decoration:underline;text-underline-offset:4px}
+.people-list li{padding:5px 9px;border-left:2px solid transparent;transition:background .2s,border-color .2s}
+.people-list li.is-selected{background:var(--wash);border-left-color:var(--accent)}
+.admired-people{margin-top:20px}
+.people-placeholder{margin:0;border:1px dashed var(--line);padding:13px 16px;font-size:12px;color:var(--muted)}
+.admired-list{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:12px}
+.admired-list li{display:flex;flex-wrap:wrap;gap:8px 16px}
+.admired-list a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.admired-list span{color:var(--muted)}
+@media(max-width:600px){
+ #education .experience-list li{grid-template-columns:44px minmax(0,1fr)}
+ #education .experience-list li>img,#education .experience-list li>.institution-mark{grid-row:auto}
+ .experience-title{gap:2px 12px}
+ #education .experience-title time{font-size:10px}
+ .mentorship-map{height:245px}
+ .constellation-core{width:115px}
+ .constellation-node{min-width:82px;padding:6px}
+ .constellation-node strong{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+ .constellation-lines path{animation:none}
+ .constellation-node>span,.people-list li{transition:none}
+}
+
+/* Mentorship information lives in the star-map popover; list is the no-JS fallback. */
+.people-list[hidden],.constellation-detail[hidden]{display:none}
+#people>.admired-people{margin:0 0 24px}
+.constellation-node[aria-expanded="true"]>span{transform:scale(1.2)}
+.constellation-node[aria-expanded="true"] strong{text-decoration:underline;text-underline-offset:4px}
+.constellation-detail{position:absolute;z-index:5;box-sizing:border-box;width:260px;max-width:calc(100% - 24px);padding:14px 16px;border:1px solid var(--line);background:var(--surface);box-shadow:0 8px 24px #24344618;border-radius:4px;font-size:12px;line-height:1.7}
+.constellation-detail>strong{display:block;font-size:14px;margin-bottom:3px}
+.constellation-detail small{display:block;font-size:11px;color:var(--muted)}
+.constellation-detail a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+@media print{.mentorship-map{display:none}.people-list[hidden]{display:grid}}
+
+.admired-intro{margin:0 0 14px;font-size:12px;line-height:1.8;color:var(--muted)}
+
+.admired-list{grid-template-columns:auto minmax(0,1fr);column-gap:32px;line-height:1.8}
+.admired-list li{display:block}
+.admired-list li:first-child,.admired-list .admired-full{grid-column:1/-1}
+.admired-list li a::after{content:":"}
+.admired-list li span{margin-left:6px}
+@media(max-width:600px){.admired-list{grid-template-columns:1fr;gap:8px}}
+
+.admired-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:14px}
+.admired-heading .experience-heading,.admired-heading .admired-intro{margin:0}

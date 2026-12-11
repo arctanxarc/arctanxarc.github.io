@@ -1,0 +1,36 @@
+@charset "UTF-8";
+.experience-columns { display: grid; grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr); gap: 24px; align-items: start; }
+.experience-column { min-width: 0; }
+.experience-column .experience-heading { margin: 0 0 17px; padding-bottom: 9px; border-bottom: 1px solid var(--line); font-size: 16px; font-weight: 500; color: var(--ink); }
+.experience-column .experience-list { gap: 18px; }
+#education .experience-title { gap: 3px 12px; }
+#education .experience-title strong { font-size: 13px; }
+#education .experience-title time { font-size: 10px; }
+.experience-column .intern-list li { min-height: 48px; }
+.institution-mark[data-institution="apple"] { background: #eef0f3; color: #303844; }
+.institution-mark[data-institution="tencent"] { background: #eef3f8; color: #456278; }
+@media (max-width: 760px) {
+  .experience-columns { grid-template-columns: minmax(0, 1fr); gap: 25px; }
+  .experience-column .experience-heading { margin-bottom: 13px; }
+  .experience-column .experience-list { gap: 13px; }
+}
+
+#education .intern-list .institution-logo { object-fit:contain; padding:6px; background:transparent; border:0; border-radius:0; box-sizing:border-box; }
+
+#education .intern-list .institution-logo { padding:0; background:transparent; border-radius:0; }
+
+.paper-text-only { grid-template-columns:minmax(0,1fr); }
+#education .intern-list { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 18px; }
+#education .intern-list li { grid-template-columns:minmax(0,1fr); align-content:start; align-items:start; gap:8px; }
+#education .intern-list li > div { min-width:0; }
+#education .intern-list .experience-title { margin-bottom:3px; }
+
+/* Education shares the internship height; rows adapt to the actual entries. */
+@media (min-width: 761px) {
+  .experience-columns { align-items:stretch; }
+  .experience-column { display:flex; flex-direction:column; }
+  #education .experience-column > .experience-list { flex:1; }
+  #education .experience-column > .experience-list:not(.intern-list) { grid-auto-rows:minmax(auto,1fr); }
+  #education .intern-list { grid-template-rows:repeat(2,minmax(auto,1fr)); }
+  #education .experience-list li > img { width:44px; height:44px; }
+}

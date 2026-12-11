@@ -1,0 +1,13 @@
+body[data-page="blog"] .post-card { grid-template-columns:minmax(0,1fr) 230px; cursor:pointer; }
+body[data-page="blog"] .post-card.no-cover { grid-template-columns:minmax(0,1fr); }
+body[data-page="blog"] .post-card h2 a::after { content:""; position:absolute; inset:0; z-index:2; }
+body[data-page="blog"] .post-card h2 a:focus-visible { outline:none; }
+body[data-page="blog"] .post-card:has(h2 a:focus-visible) { outline:2px solid var(--accent); outline-offset:4px; }
+body[data-page="blog"] .post-card:hover h2 a { color:var(--accent); }
+body[data-page="blog"] .post-card .post-visual { display:flex; width:230px; height:160px; padding:9px; box-sizing:border-box; align-self:center; }
+body[data-page="blog"] .post-card .post-visual img { width:100%; height:100%; object-fit:contain; }
+@media(max-width:700px) {
+ body[data-page="blog"] .post-card { grid-template-columns:minmax(0,1fr); }
+ body[data-page="blog"] .post-card .post-visual { width:100%; height:auto; min-height:150px; max-height:240px; padding:10px; }
+ body[data-page="blog"] .post-card .post-visual img { height:auto; max-height:220px; }
+}
