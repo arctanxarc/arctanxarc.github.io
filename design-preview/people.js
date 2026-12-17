@@ -146,7 +146,7 @@
     const {x: cx, y: cy} = locate(core, w * (w < 450 ? .24 : .18) + (motion.matches ? 0 : Math.sin(t * .3) * 1), h * (w < 450 ? .84 : .78));
     sky.style.setProperty("--core-x", `${cx}px`);
     sky.style.setProperty("--core-y", `${cy}px`);
-    const positions = w < 450 ? [[.23,.12],[.72,.12],[.23,.34],[.72,.34],[.74,.56],[.23,.56]] : [[.2,.26],[.72,.23],[.43,.72],[.45,.42],[.78,.70],[.60,.61]];
+    const positions = w < 450 ? [[.23,.10],[.72,.10],[.23,.28],[.72,.28],[.72,.46],[.23,.46],[.23,.64],[.72,.64]] : [[.18,.22],[.76,.20],[.42,.75],[.40,.25],[.82,.71],[.62,.72],[.30,.48],[.62,.44]];
     nodes.forEach(({button,line,trail}, i) => {
       const p = positions[i] || [.5,.2];
       const {x, y} = locate(button,
